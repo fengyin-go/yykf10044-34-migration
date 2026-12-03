@@ -1,0 +1,10 @@
+// 本地存档（localStorage）→ IndexedDB 设备数据库迁移子系统统一出口。
+export * from './constants'
+export * from './types'
+export * from './browser'
+export * from './util'
+export { SwitchCoordinator } from './switch-coordinator'
+export type { AcceptWriteInput, AcceptResult } from './switch-coordinator'
+export { CompatAppPage, LegacyAppPage, businessNoOf } from './app-pages'
+export type { ActionOutcome } from './app-pages'
+export { G1, G2, N12, N13, seedLegacyDeviceArchive, expectedRecordShape } from './scenario-fixture'

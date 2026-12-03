@@ -7,7 +7,9 @@
     "dev": "vite",
     "build": "vue-tsc --noEmit && vite build",
     "preview": "vite preview",
-    "typecheck": "vue-tsc --noEmit"
+    "typecheck": "vue-tsc --noEmit",
+    "test:migration": "node --import ./scripts/ts-test-hooks.mjs --experimental-strip-types --test \"src/migration/__tests__/*.test.ts\"",
+    "demo:migration": "node --import ./scripts/ts-test-hooks.mjs --experimental-strip-types scripts/migration-demo.ts"
   },
   "dependencies": {
     "vue": "^3.4.21",
